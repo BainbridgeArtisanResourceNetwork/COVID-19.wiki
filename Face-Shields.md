@@ -7,7 +7,7 @@ This wiki page it the top level page for the BARN ETA face shield efforts.
 3. Coordinate interaction with local first reponders in need to understand their needs and which face shield designs 
 
 ## Current Activities
-* 4/7 - We are recommending that people that have 3D printers and want to contribute NOW by printing parts for face shields contribute via "masksfordocs". BARN will act as a collection point for local makers to give the masksfordocs folks a single pickup location in this area. We have a special wiki page with more info: 
+* 4/7 - We are recommending that people that have 3D printers and want to contribute NOW by printing parts for face shields contribute via "masksfordocs". BARN will act as a collection point for local makers to give the masksfordocs folks a single pickup location in this area. We have a special wiki page with more info: [MasksForDocs info page](https://github.com/BainbridgeArtisanResourceNetwork/COVID-19/wiki/face-shields---MasksForDocs)
 * 4/5 - Doug has been meeting with members of Bainbridge Prepares (link needed here). Mostly, they have been telling him they are finding commercial sources, but recently have been considering locally made devices. Doug is meeting with them to shown them samples of various designs and find out which they prefer (and which they reject).
 * 4/5 Bill has been in contact with at least one doctor from Harrison Hospital and is working to understand their design requirements.  
 * 4/5 - **_NEED A VOLUNTEER_** to build a mailing list that people can add their names to so that when we get the call to build, we can alert everyone. Ideally this is some form of automated thing a volunteer can add their name to.
