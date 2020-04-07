@@ -11,8 +11,7 @@ This wiki page it the top level page for the BARN ETA face shield efforts.
 * 4/7 - You can also contribute by printing prusa face shields that are defined [here](https://github.com/BainbridgeArtisanResourceNetwork/COVID-19/tree/master/FaceShields/Kitsap). Please read the pdf for details. Completed parts can be dropped off at BARN. in a bin at the front of the building. In order to help minimize possible contamination, parts should be handled wearing gloves and a facemask while printing, and be placed in a sealed plastic bag before delivering to BARN. 
 * 4/5 - Doug has been meeting with members of Bainbridge Prepares (link needed here). Mostly, they have been telling him they are finding commercial sources, but recently have been considering locally made devices. Doug is meeting with them to shown them samples of various designs and find out which they prefer (and which they reject).
 * 4/5 Bill has been in contact with at least one doctor from Harrison Hospital and is working to understand their design requirements.  
-* 4/5 - **_NEED A VOLUNTEER_** to build a mailing list that people can add their names to so that when we get the call to build, we can alert everyone. Ideally this is some form of automated thing a volunteer can add their name to.
-* 4/5 Several volunteers have printed, or are printing various designs and identifying slicer settings that work well for various designs and materials. 
+ 
 
 ## Expected future activities
 * Once Bainbridge Prepares decides on a design and we understand the volume needed, we will put out a "Call to Action" to print as many parts as needed.
