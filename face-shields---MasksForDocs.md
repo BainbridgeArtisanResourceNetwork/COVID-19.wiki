@@ -19,14 +19,15 @@ For those with Prusa printers, a 3MF file that has two frames fit to the buiold 
 For those that want to read more, the official repository for the verkstan design is [here](https://www.youmagine.com/designs/protective-visor-by-3dverkstan/). We've also put a local copy of the latest (as of 4/7) zip file from verkstan in our github repo ([here](https://github.com/BainbridgeArtisanResourceNetwork/COVID-19/blob/master/FaceShields/Verkstan/North_America_6-hole.zip)). It has additional information, like  an instruction sheet for using a 3-hole punch to punch the required holes in the shield material.
 
 
-
-
-### Material
+### Frame Material
 * preferred: PETG
 * acceptable: PLA
 
+### Shield Material
+* The shield itself is made from a letter-size piece of PVC or PET plastic, hole punched twice with a "regular 3-hole punch", and two corners rounded off. We have been purchasing .007in (aka 7mil) "binder covers" from amazon.
+
 ### Packaging
-After you make the parts, they need to be packaged before being dropped off. Each part should be put into a plastic bag and...
+After you make the parts, they need to be packaged before being dropped off. In order to help minimize possible contamination, parts should be handled wearing gloves and a facemask while printing, and be placed in a sealed plastic bag before delivering to BARN.
 
 ### Get them to the MasksForDocs folks
 There is a BIN at BARN where you can drop off your completed parts. At present, there is a "face mask" bin that you can use, but Doug is going to make a special bin if we get enough traction.  
